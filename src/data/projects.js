@@ -1,0 +1,87 @@
+// Update `planned` / `implemented` lists so they match what you actually built.
+// Replace each `github` and `demo` value with a real URL; null renders a placeholder.
+export const projects = [
+  {
+    id: 'pharmacy-crm',
+    index: '01',
+    name: 'Pharmacy CRM System',
+    category: 'Backend-Focused Web Application',
+    overview: 'A pharmacy management and customer relationship application designed to manage customer records, medicine inventory, orders, and daily pharmacy operations.',
+    problem: 'Pharmacies often juggle customer records, stock levels and orders across disconnected tools. This application brings them into one system.',
+    implemented: [
+      'Backend features for pharmacy operations and customer workflows',
+      'RESTful API endpoints between application layers',
+      'Spring Data JPA and Hibernate mapping with MySQL storage',
+      'Input validation and exception handling',
+      'API testing and request/response verification with Postman',
+    ],
+    planned: [
+      'Spring Security + JWT authentication and authorization (implemented where applicable; confirm scope)',
+      'Inventory, stock tracking, prescription and billing workflows (confirm scope)',
+    ],
+    stack: ['Java', 'Spring Boot', 'Spring Data JPA', 'Hibernate', 'MySQL', 'REST APIs', 'Spring Security', 'JWT', 'Postman'],
+    highlights: [
+      'Controller-Service-Repository architecture',
+      'Spring Data JPA persistence on a relational MySQL schema',
+      'REST API layer verified with Postman',
+      'Input validation and exception handling',
+    ],
+    flow: ['Client / Postman', 'REST Controller', 'Service', 'JPA Repository', 'MySQL'],
+    workflow: [
+      'A client (tested with Postman) sends a request to the REST API.',
+      'The controller receives and validates the request.',
+      'The service layer applies the pharmacy business logic.',
+      'The repository (Spring Data JPA / Hibernate) reads or writes MySQL.',
+      'A JSON response, or a handled exception message, returns to the client.',
+    ],
+    entities: ['Customer', 'Medicine', 'Order', 'Prescription', 'Billing'],
+    decisions: [
+      'Layered Controller-Service-Repository structure keeps business rules out of controllers.',
+      'Spring Data JPA with Hibernate handles persistence and entity mapping.',
+      'Validation and exception handling return clear API errors.',
+    ],
+    github: null,
+    demo: null,
+  },
+  {
+    id: 'ecommerce',
+    index: '02',
+    name: 'E-Commerce Product Management System',
+    category: 'Full-Stack Web Application',
+    overview: 'A modern e-commerce application that provides product discovery and product management through an integrated React frontend and Spring Boot backend.',
+    problem: 'Shoppers and admins need to create, find and navigate large product catalogs quickly, with the frontend and backend working together reliably.',
+    implemented: [
+      'Product management with create, read, update and delete (CRUD)',
+      'Spring Boot REST APIs with MySQL persistence via Spring Data JPA and Hibernate',
+      'Product search and filtering',
+      'Pagination and sorting for product navigation',
+      'React.js frontend integrated with the REST APIs',
+      'API and workflow testing with Postman',
+    ],
+    planned: [
+      'Shopping cart, order placement, user authentication and admin/user workflows (confirm status)',
+    ],
+    stack: ['Java', 'Spring Boot', 'Spring Data JPA', 'Hibernate', 'MySQL', 'React.js', 'REST APIs', 'HTML5', 'CSS3', 'JavaScript', 'Postman'],
+    highlights: [
+      'RESTful API communication between React and Spring Boot',
+      'Search, filtering, pagination and sorting handled through the API',
+      'Database persistence with Hibernate',
+    ],
+    flow: ['React UI', 'REST Controller', 'Service', 'JPA Repository', 'MySQL'],
+    workflow: [
+      'A React component calls the REST API with Fetch (page, sort, search and filter parameters).',
+      'The controller receives and validates the request.',
+      'The service layer applies product logic.',
+      'The repository (Spring Data JPA / Hibernate) queries MySQL.',
+      'A paged JSON response returns to the UI for rendering.',
+    ],
+    entities: ['Product', 'Category', 'User', 'Order'],
+    decisions: [
+      'REST endpoints decouple the React frontend from the Spring Boot backend.',
+      'Pagination and sorting keep large product lists fast to navigate.',
+      'Hibernate entities map products to relational tables.',
+    ],
+    github: null,
+    demo: null,
+  },
+]
